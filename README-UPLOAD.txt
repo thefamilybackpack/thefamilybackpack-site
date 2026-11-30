@@ -1,12 +1,15 @@
-FULL SITE — improved search snippets (titles + descriptions)
-=============================================================
-Drag everything into the repo ROOT and commit (merges; images kept).
+UPLOAD TO GITHUB - drop into repo root, keep folders, commit.
 
-This round: every page's meta description trimmed to ~140-155 chars so Google
-shows it in full (they were being cut off mid-sentence at ~160). Title
-separators fixed from ", " to " | " on the homepage, coloring-book and
-work-with-us pages, and a couple of over-long titles shortened. Keywords kept.
+NEW PAGE
+  best-travel-crib/index.html   (new travel crib guide)
 
-Also includes the centered-layout fix, deepened pages, share button, City
-Museum widget and lodging-CTA fixes from the recent rounds, so this one upload
-brings the whole site current.
+UPDATED (internal + reciprocal links to the new page)
+  index.html  (homepage: new "Best Travel Cribs" card)
+  cares-harness-airplane/index.html
+  best-personal-item-backpack/index.html
+  best-backpack-for-theme-parks/index.html
+  best-kids-ride-on-suitcase/index.html
+  best-car-seat-travel-bags/index.html
+  best-diaper-bags-for-flying/index.html
+  best-diaper-bag-for-international-travel/index.html
+  sitemap.xml  (now 113 URLs)
