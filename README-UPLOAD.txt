@@ -1,15 +1,18 @@
-UPLOAD TO GITHUB - drop into repo root, keep folders, commit.
+SITE-WIDE SEO FOUNDATION (head tags only - NO body content changed)
+ 
+What changed: every page's <head> now has:
+  - <meta name="robots" content="max-image-preview:large, ...">   (unlocks Google Discover)
+  - Open Graph tags (og:title / og:description / og:url / og:type / og:site_name)
+  - og:image + twitter:image pointing to each page's existing hero image (89 pages)
+  - Twitter Card tags (summary_large_image where an image exists)
+ 
+These are invisible SEO/social tags. No text, products, prices, or titles were changed.
+ 
+HOW TO UPLOAD: this mirrors the repo structure. Drop all folders into the repo
+root (overwriting the existing index.html files), keep folders, commit, push.
+ 
+NOTE: 26 pages have no hero image yet, so they got OG text tags but no og:image
+(all gear pages + a few like midwest-family-vacations). Those need a hero image
+added next to fully work in Discover/Pinterest.
 
-NEW PAGE
-  best-travel-crib/index.html   (new travel crib guide)
-
-UPDATED (internal + reciprocal links to the new page)
-  index.html  (homepage: new "Best Travel Cribs" card)
-  cares-harness-airplane/index.html
-  best-personal-item-backpack/index.html
-  best-backpack-for-theme-parks/index.html
-  best-kids-ride-on-suitcase/index.html
-  best-car-seat-travel-bags/index.html
-  best-diaper-bags-for-flying/index.html
-  best-diaper-bag-for-international-travel/index.html
-  sitemap.xml  (now 113 URLs)
+ALSO INCLUDED: sitemap.xml (all lastmod bumped to 2026-12-01 to prompt Google recrawl).
