@@ -545,7 +545,7 @@ img,svg,video,iframe,table{max-width:100%;height:auto}
             <strong>Compare indoor waterpark resorts and family hotels</strong>
             <p>Live availability and nightly rates for Great Wolf Mason, the Sandusky resorts and family hotels, by date.</p>
           </div>
-          <a class="cta" href="https://booking.stay22.com/thefamilybackpack/pzjan3fd0A?campaign=indoor-water-parks-near-cincinnati" rel="sponsored nofollow">Check rates</a>
+          <a class="cta" href="https://booking.stay22.com/thefamilybackpack/pzjan3fd0A" rel="sponsored nofollow">Check rates</a>
         </div>
         <div class="fieldnote"><span class="lbl mono">Field note</span><p>With toddlers, Great Wolf Mason is the easy pick: it is close, it is gentle, and you never leave the building. For bigger kids who want serious slides, the drive to Kalahari in Sandusky pays off, it is in a different size class entirely. Our money rule for any of them: book an off-peak weeknight, eat at least one meal off-site, and remember the water park is included with the room, so you do not also need to buy day passes on top.</p></div>        <div class="checklist">
 <div class="cl-title mono">Planning checklist</div>          <ul class="cl-items">
@@ -630,6 +630,7 @@ img,svg,video,iframe,table{max-width:100%;height:auto}
   <div class="wrap mono">
     <span>The Family Backpack · Midwest Field Guides</span>
     <span>Curated, checked, and dated &middot; Est. 2026</span>
+    <span class="legal"><a href="/privacy-policy/" style="text-decoration:underline">Privacy Policy</a> &middot; <a href="/affiliate-disclosure/" style="text-decoration:underline">Affiliate Disclosure</a></span>
   </div>
 </footer>
 
@@ -644,22 +645,5 @@ var t=setInterval(function(){go(i+1);},3000);function r(){clearInterval(t);t=set
 })();
 </script>
 
-<script>
-/* TFB affiliate-click tracking -> GA4 (G-19ZT98VWWW) */
-(function(){
-  function send(a){
-    if(typeof gtag!=='function')return;
-    var href=a.getAttribute('href')||'';
-    var net=href.indexOf('amazon.')>-1?'amazon':(href.indexOf('stay22.com')>-1?'stay22':'other');
-    var tid='';var m=href.match(/[?&]tag=([^&]+)/);if(m)tid=decodeURIComponent(m[1]);
-    var c=href.match(/[?&]campaign=([^&]+)/);if(c)tid=decodeURIComponent(c[1]);
-    try{gtag('event','affiliate_click',{affiliate_network:net,page_path:location.pathname,link_url:href,tracking_id:tid,link_text:(a.textContent||'').trim().slice(0,80)});}catch(e){}
-  }
-  document.addEventListener('click',function(e){
-    var a=e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;
-    if(a)send(a);
-  },true);
-})();
-</script>
 </body>
 </html>
