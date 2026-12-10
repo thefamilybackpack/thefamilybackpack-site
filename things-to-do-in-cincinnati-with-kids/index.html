@@ -572,7 +572,7 @@ img,svg,video,iframe,table{max-width:100%;height:auto}
             <strong>Compare family hotels and resorts in Cincinnati</strong>
             <p>Live availability and nightly rates for downtown hotels and Mason-area family resorts, by date.</p>
           </div>
-          <a class="cta" href="https://booking.stay22.com/thefamilybackpack/pzjan3fd0A?campaign=things-to-do-in-cincinnati-with-kids" rel="sponsored nofollow">Check rates</a>
+          <a class="cta" href="https://booking.stay22.com/thefamilybackpack/pzjan3fd0A" rel="sponsored nofollow">Check rates</a>
         </div>
         <div class="hublinks">
           <div class="hl-hd"><span class="mono">Keep planning</span><h2>More for a Cincinnati family trip</h2></div>
@@ -653,6 +653,7 @@ img,svg,video,iframe,table{max-width:100%;height:auto}
   <div class="wrap mono">
     <span>The Family Backpack · Midwest Field Guides</span>
     <span>Curated, checked, and dated &middot; Est. 2026</span>
+    <span class="legal"><a href="/privacy-policy/" style="text-decoration:underline">Privacy Policy</a> &middot; <a href="/affiliate-disclosure/" style="text-decoration:underline">Affiliate Disclosure</a></span>
   </div>
 </footer>
 
@@ -667,22 +668,5 @@ var t=setInterval(function(){go(i+1);},3000);function r(){clearInterval(t);t=set
 })();
 </script>
 
-<script>
-/* TFB affiliate-click tracking -> GA4 (G-19ZT98VWWW) */
-(function(){
-  function send(a){
-    if(typeof gtag!=='function')return;
-    var href=a.getAttribute('href')||'';
-    var net=href.indexOf('amazon.')>-1?'amazon':(href.indexOf('stay22.com')>-1?'stay22':'other');
-    var tid='';var m=href.match(/[?&]tag=([^&]+)/);if(m)tid=decodeURIComponent(m[1]);
-    var c=href.match(/[?&]campaign=([^&]+)/);if(c)tid=decodeURIComponent(c[1]);
-    try{gtag('event','affiliate_click',{affiliate_network:net,page_path:location.pathname,link_url:href,tracking_id:tid,link_text:(a.textContent||'').trim().slice(0,80)});}catch(e){}
-  }
-  document.addEventListener('click',function(e){
-    var a=e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;
-    if(a)send(a);
-  },true);
-})();
-</script>
 </body>
 </html>
