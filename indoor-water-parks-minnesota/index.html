@@ -557,7 +557,7 @@ img,svg,video,iframe,table{max-width:100%;height:auto}
             <strong>See current prices for the resorts, by date</strong>
             <p>Live availability and nightly rates for the waterpark resorts in Minnesota and the Dells, filtered for families.</p>
           </div>
-          <a class="cta" href="https://booking.stay22.com/thefamilybackpack/pzjan3fd0A" rel="sponsored nofollow">Check rates</a>
+          <a class="cta" href="https://booking.stay22.com/thefamilybackpack/pzjan3fd0A?campaign=indoor-water-parks-minnesota" rel="sponsored nofollow">Check rates</a>
         </div>
         <div class="fieldnote"><span class="lbl mono">Field note</span><p>A money-saving note from doing these trips: resort water parks swing hard in price by date, and a winter <strong>weekday</strong> or a non-holiday weekend can cost less than half of a Saturday in a school break. Because access at Great Wolf is tied to the room, the nightly rate is really the price of the water park, so watch the calendar. And if you only want a few hours in the water, the city-run <strong>Great River</strong> park beats booking an overnight you did not need.</p></div>        <div class="checklist">
 <div class="cl-title mono">Minnesota indoor water park checklist</div>          <ul class="cl-items">
@@ -651,5 +651,22 @@ var t=setInterval(function(){go(i+1);},3000);function r(){clearInterval(t);t=set
 })();
 </script>
 
+<script>
+/* TFB affiliate-click tracking -> GA4 (G-19ZT98VWWW) */
+(function(){
+  function send(a){
+    if(typeof gtag!=='function')return;
+    var href=a.getAttribute('href')||'';
+    var net=href.indexOf('amazon.')>-1?'amazon':(href.indexOf('stay22.com')>-1?'stay22':'other');
+    var tid='';var m=href.match(/[?&]tag=([^&]+)/);if(m)tid=decodeURIComponent(m[1]);
+    var c=href.match(/[?&]campaign=([^&]+)/);if(c)tid=decodeURIComponent(c[1]);
+    try{gtag('event','affiliate_click',{affiliate_network:net,page_path:location.pathname,link_url:href,tracking_id:tid,link_text:(a.textContent||'').trim().slice(0,80)});}catch(e){}
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;
+    if(a)send(a);
+  },true);
+})();
+</script>
 </body>
 </html>

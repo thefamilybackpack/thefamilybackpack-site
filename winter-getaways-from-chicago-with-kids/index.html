@@ -533,7 +533,7 @@ img,svg,video,iframe,table{max-width:100%;height:auto}
             <strong>See live rates for every trip on this list</strong>
             <p>Compare family-friendly hotels and resorts for these getaways by your dates, all in one place.</p>
           </div>
-          <a class="cta" href="https://booking.stay22.com/thefamilybackpack/pzjan3fd0A" rel="sponsored nofollow">Check rates</a>
+          <a class="cta" href="https://booking.stay22.com/thefamilybackpack/pzjan3fd0A?campaign=winter-getaways-from-chicago-with-kids" rel="sponsored nofollow">Check rates</a>
         </div>        <div class="widgetblock">
 <span class="lbl mono">Winter getaways from Chicago, at a glance</span>          <table style="width:100%;border-collapse:collapse;font-size:.92rem;line-height:1.4">
   <thead><tr style="text-align:left"><th style="padding:8px 10px;border-bottom:2px solid #d8cfb6">Getaway</th><th style="padding:8px 10px;border-bottom:2px solid #d8cfb6">Drive</th><th style="padding:8px 10px;border-bottom:2px solid #d8cfb6">Winter draw</th></tr></thead>
@@ -555,7 +555,7 @@ img,svg,video,iframe,table{max-width:100%;height:auto}
             <strong>Compare family stays for this trip</strong>
             <p>Live availability and nightly rates for family-friendly hotels and resorts, by date.</p>
           </div>
-          <a class="cta" href="https://booking.stay22.com/thefamilybackpack/pzjan3fd0A" rel="sponsored nofollow">Check rates</a>
+          <a class="cta" href="https://booking.stay22.com/thefamilybackpack/pzjan3fd0A?campaign=winter-getaways-from-chicago-with-kids" rel="sponsored nofollow">Check rates</a>
         </div>
         <div class="hublinks">
           <div class="hl-hd"><span class="mono">Pack smart</span><h2>Gear for the trip</h2></div>
@@ -655,5 +655,22 @@ var t=setInterval(function(){go(i+1);},3000);function r(){clearInterval(t);t=set
 })();
 </script>
 
+<script>
+/* TFB affiliate-click tracking -> GA4 (G-19ZT98VWWW) */
+(function(){
+  function send(a){
+    if(typeof gtag!=='function')return;
+    var href=a.getAttribute('href')||'';
+    var net=href.indexOf('amazon.')>-1?'amazon':(href.indexOf('stay22.com')>-1?'stay22':'other');
+    var tid='';var m=href.match(/[?&]tag=([^&]+)/);if(m)tid=decodeURIComponent(m[1]);
+    var c=href.match(/[?&]campaign=([^&]+)/);if(c)tid=decodeURIComponent(c[1]);
+    try{gtag('event','affiliate_click',{affiliate_network:net,page_path:location.pathname,link_url:href,tracking_id:tid,link_text:(a.textContent||'').trim().slice(0,80)});}catch(e){}
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;
+    if(a)send(a);
+  },true);
+})();
+</script>
 </body>
 </html>

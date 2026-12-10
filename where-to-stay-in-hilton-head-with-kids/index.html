@@ -517,6 +517,16 @@ img,svg,video,iframe,table{max-width:100%;height:auto}
           </tbody>
         </table>
 
+        <div class="s22-live" style="margin:22px 0 20px">
+          <div style="background:var(--paper);border:1px solid var(--line);border-radius:var(--r2);overflow:hidden;box-shadow:var(--sh1)">
+            <div style="padding:13px 17px;border-bottom:1px solid var(--line)">
+              <div style="font-size:.63rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--coral-d)">Live prices &amp; availability</div>
+              <div style="font-size:1.08rem;font-weight:800;color:var(--ink);margin-top:3px">Compare places to stay on Hilton Head Island</div>
+              <div style="font-size:.84rem;color:var(--ink2);margin-top:3px">Real rentals and hotels with live nightly prices. Tap a card or map pin to check availability and book.</div>
+            </div>
+            <iframe src="https://www.stay22.com/embed/gm?aid=thefamilybackpack&lat=32.2163&lng=-80.7526&venue=Hilton+Head+Island&maincolor=2F82F5&listviewexpand=true&campaign=where-to-stay-in-hilton-head-with-kids" width="100%" height="500" frameborder="0" style="border:0;display:block" loading="lazy" title="Places to stay on Hilton Head Island"></iframe>
+          </div>
+        </div>
         <h2><span class="kicker-line mono">The south end</span>Sea Pines</h2>
         <p><strong>Best for: families who want everything inside one gate.</strong> Sea Pines is the big forested preserve at the south end, the part most people picture when they picture Hilton Head: the candy-striped <strong>Harbour Town lighthouse</strong>, miles of bike paths under the live oaks, and a wide, firm beach you can walk for an hour. For a family it is about as easy as the island gets. Almost everything you need is inside the gate, so once you are in you barely touch the car. The trade-offs are honest ones: it is the priciest corner of the island, and day visitors pay a gate pass. With little kids we steer toward the quieter south end near <strong>South Beach</strong>, where the water on the Calibogue Sound side is calmer and shallower than the open Atlantic. Sea Pines also hides a real bonus for young families: <strong>Lawton Stables</strong> in the Forest Preserve, with pony rides and a small animal farm (goats, pot-bellied pigs, miniature donkeys and alpacas) that toddlers adore. Is it worth the premium? If you want the prettiest, most self-contained week and the budget allows, yes; if you are mostly after beach and value, you can do better elsewhere.</p>
         <p style="margin:2px 0 12px"><a class="minicta" href="https://www.stay22.com/allez/roam?aid=thefamilybackpack&amp;address=Sea+Pines%2C+Hilton+Head+Island%2C+SC&amp;lmaID=6aaabcb883570fc6d6a8c9ec" rel="sponsored nofollow" target="_blank">Check family stays in Sea Pines &rarr;</a></p>
@@ -664,5 +674,22 @@ var t=setInterval(function(){go(i+1);},3000);function r(){clearInterval(t);t=set
 })();
 </script>
 
+<script>
+/* TFB affiliate-click tracking -> GA4 (G-19ZT98VWWW) */
+(function(){
+  function send(a){
+    if(typeof gtag!=='function')return;
+    var href=a.getAttribute('href')||'';
+    var net=href.indexOf('amazon.')>-1?'amazon':(href.indexOf('stay22.com')>-1?'stay22':'other');
+    var tid='';var m=href.match(/[?&]tag=([^&]+)/);if(m)tid=decodeURIComponent(m[1]);
+    var c=href.match(/[?&]campaign=([^&]+)/);if(c)tid=decodeURIComponent(c[1]);
+    try{gtag('event','affiliate_click',{affiliate_network:net,page_path:location.pathname,link_url:href,tracking_id:tid,link_text:(a.textContent||'').trim().slice(0,80)});}catch(e){}
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;
+    if(a)send(a);
+  },true);
+})();
+</script>
 </body>
 </html>
