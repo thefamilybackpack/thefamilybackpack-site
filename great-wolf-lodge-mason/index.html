@@ -579,7 +579,7 @@ img,svg,video,iframe,table{max-width:100%;height:auto}
             <strong>Compare rates for Great Wolf Mason and nearby family hotels</strong>
             <p>Live availability and nightly rates for Great Wolf Lodge Mason and family-friendly hotels near Kings Island, by date.</p>
           </div>
-          <a class="cta" href="https://booking.stay22.com/thefamilybackpack/pzjan3fd0A" rel="sponsored nofollow">Check rates</a>
+          <a class="cta" href="https://booking.stay22.com/thefamilybackpack/pzjan3fd0A?campaign=great-wolf-lodge-mason" rel="sponsored nofollow">Check rates</a>
         </div>
         <div class="s22-live" style="margin:18px 0 8px">
           <div style="background:var(--paper);border:1px solid var(--line);border-radius:var(--r2);overflow:hidden;box-shadow:var(--sh1)">
@@ -588,7 +588,7 @@ img,svg,video,iframe,table{max-width:100%;height:auto}
               <div style="font-size:1.08rem;font-weight:800;color:var(--ink);margin-top:3px">Check live rates at Great Wolf Mason and nearby stays</div>
               <div style="font-size:.84rem;color:var(--ink2);margin-top:3px">Real hotels with live nightly prices. Tap a card or map pin to check availability and book.</div>
             </div>
-            <iframe src="https://www.stay22.com/embed/gm?aid=thefamilybackpack&lat=39.36&lng=-84.31&venue=Great+Wolf+Lodge+Mason+OH&maincolor=2F82F5&listviewexpand=true" width="100%" height="500" frameborder="0" style="border:0;display:block" loading="lazy" title="Places to stay"></iframe>
+            <iframe src="https://www.stay22.com/embed/gm?aid=thefamilybackpack&lat=39.36&lng=-84.31&venue=Great+Wolf+Lodge+Mason+OH&maincolor=2F82F5&listviewexpand=true&campaign=great-wolf-lodge-mason" width="100%" height="500" frameborder="0" style="border:0;display:block" loading="lazy" title="Places to stay"></iframe>
           </div>
         </div>
         <div class="hublinks">
@@ -685,5 +685,22 @@ var t=setInterval(function(){go(i+1);},3000);function r(){clearInterval(t);t=set
 })();
 </script>
 
+<script>
+/* TFB affiliate-click tracking -> GA4 (G-19ZT98VWWW) */
+(function(){
+  function send(a){
+    if(typeof gtag!=='function')return;
+    var href=a.getAttribute('href')||'';
+    var net=href.indexOf('amazon.')>-1?'amazon':(href.indexOf('stay22.com')>-1?'stay22':'other');
+    var tid='';var m=href.match(/[?&]tag=([^&]+)/);if(m)tid=decodeURIComponent(m[1]);
+    var c=href.match(/[?&]campaign=([^&]+)/);if(c)tid=decodeURIComponent(c[1]);
+    try{gtag('event','affiliate_click',{affiliate_network:net,page_path:location.pathname,link_url:href,tracking_id:tid,link_text:(a.textContent||'').trim().slice(0,80)});}catch(e){}
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;
+    if(a)send(a);
+  },true);
+})();
+</script>
 </body>
 </html>
